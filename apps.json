@@ -5,6 +5,24 @@
   "website": "https://github.com/Amaryt1/Mstoda",
   "apps": [
     {
+      "bundleIdentifier": "com.amar.yt",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-05T00:59:10Z",
+          "downloadURL": "https://pixeldrain.com/api/file/TspyyFtz?download",
+          "localizedDescription": "⚜ PES Mobile — نسخة خاصة للآيفون والآيباد.\nالإصدار 1.0 | AmarYT.com\nنسخة غير رسمية. تظهر في لقطة النسخة المرسلة مكافآت GP وCoins؛ لم يتم التحقق من توفر المكافآت أو توافق النسخة.\n\n⚜ PES Mobile — Private, unofficial edition for iPhone and iPad.\nVersion 1.0 | AmarYT.com\nRewards shown in the supplied screenshot have not been independently verified."
+        }
+      ],
+      "screenshotURLs": [],
+      "name": "PES Mobile",
+      "developerName": "AmarYT.com",
+      "category": "ألعاب",
+      "localizedDescription": "⚜ PES Mobile — نسخة خاصة للآيفون والآيباد.\nالإصدار 1.0 | AmarYT.com\nنسخة غير رسمية. تظهر في لقطة النسخة المرسلة مكافآت GP وCoins؛ لم يتم التحقق من توفر المكافآت أو توافق النسخة.\n\n⚜ PES Mobile — Private, unofficial edition for iPhone and iPad.\nVersion 1.0 | AmarYT.com\nRewards shown in the supplied screenshot have not been independently verified.",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/37/c1/70/37c17053-7ab3-6268-face-66b588f60ce5/Placeholder.mill/0x514h.jpg",
+      "sortOrder": -5
+    },
+    {
       "bundleIdentifier": "com.toyopagroup.picaboo",
       "versions": [
         {
